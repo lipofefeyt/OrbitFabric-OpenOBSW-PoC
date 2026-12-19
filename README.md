@@ -1,6 +1,38 @@
 # OrbitFabric ↔ OpenOBSW/OpenSVF : PoC to Reference Integration
 
-## The Vision
+## Project Status: Successfully Completed
+
+The joint OrbitFabric, OpenOBSW and OpenSVF Proof of Concept and the subsequent Reference Integration have successfully achieved their original engineering objectives.
+
+The collaboration demonstrated end-to-end continuity from mission-level semantics and generated integration artifacts to native flight software execution, ground segment interaction and verification evidence, while preserving the architectural responsibilities of each participating system.
+
+The validated Reference Integration baseline (v0.1.0) was established on September 1, 2026.
+
+This repository is preserved as an engineering reference for the original collaboration, including its implementation, architectural decisions, validation results and experimental evidence.
+
+## Where the Projects Continue
+
+Since the completion of this activity, the participating projects have continued to evolve independently.
+
+### OrbitFabric
+
+The reference integration has evolved into a dedicated, reusable Adapter, extending the original capabilities with scenario verification projection, native target bindings, integration traceability and product-level qualification.
+
+- [OrbitFabric Core](https://github.com/OrbitFabric/orbitfabric)
+- [OrbitFabric OpenOBSW/OpenSVF Adapter](https://github.com/OrbitFabric/orbitfabric-openobsw-opensvf-adapter)
+
+### OpenOBSW and OpenSVF
+
+OpenOBSW and OpenSVF continue to evolve as independent open-source projects, extending their native flight software, simulation, closed-loop validation and verification capabilities.
+
+- [OpenOBSW Repository](https://github.com/lipofefeyt/openobsw) | [Documentation](https://openobsw.readthedocs.io/)
+- [OpenSVF Repository](https://github.com/lipofefeyt/opensvf) | [Documentation](https://opensvf.readthedocs.io/)
+
+For the original collaboration's validated scope and engineering results, see the [Reference Integration Baseline v0.1](docs/reference_integration_baseline_v0_1.md).
+
+The completion of this repository's original objectives marks the conclusion of the joint PoC and Reference Integration activity, not the end of the technical evolution of the participating projects.
+
+## Original Vision
 
 This repository began as a Proof of Concept (PoC) demonstrating a minimal, end-to-end Model-Based Systems Engineering (MBSE) continuity chain for spacecraft software validation. It now also preserves the first validated OpenOBSW/OpenSVF Reference Integration baseline extracted from that evidence.
 
@@ -129,7 +161,7 @@ YAMCS runtime evidence
 
 Core remains the semantic authority for mission meaning. The Projection Profile and Adapter own integration-specific projection choices and traceability; obsw-srdb/OpenOBSW own target composition and flight/runtime behavior; OpenSVF and YAMCS retain their native verification and ground-runtime semantics.
 
-## Current Baseline
+## Validated Historical Baseline
 
 The selected PoC vertical slice is now closed at the representative integration-evidence level.
 
@@ -226,12 +258,10 @@ The reviewed ownership direction is:
 * OpenSVF owns native simulation, spacecraft loading, campaign/procedure semantics, XTCE generation from the composed SRDB path, and `YamcsBridge`.
 * YAMCS owns MDB/runtime interpretation, TM/TC links, archive behavior, and command release semantics.
 
-## Development Workflow
+## Historical Development Workflow
 
-This PoC and Reference Integration are developed through branch-based collaboration.
+The original PoC and Reference Integration were developed through branch-based collaboration and reviewed pull requests.
 
-Use branches and pull requests.
+The [Development Workflow](docs/development_workflow.md) is retained for historical reference and reproducibility.
 
-Do not push directly to `main`.
-
-For local setup and collaborator workflow, see [Development Workflow](docs/development_workflow.md).
+For active development and new contributions, please refer to the respective project repositories listed above.
